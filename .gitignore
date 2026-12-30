@@ -1,0 +1,12 @@
+# 密钥与本机私有文件绝对不入库
+secrets.env
+*.secrets
+.env
+.env.*
+.zshrc.local
+zshrc.local
+
+# 临时备份与系统文件
+*.bak
+*.bak-*
+.DS_Store
